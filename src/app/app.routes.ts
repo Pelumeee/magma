@@ -22,7 +22,7 @@ export const routes: Routes = [
     loadComponent: () => import('./pages/contact/contact').then((m) => m.Contact),
   },
   {
-    path: 'equipments',
+    path: 'equipment',
     loadComponent: () => import('./pages/equipments/equipments').then((m) => m.Equipments),
   },
   //   {
