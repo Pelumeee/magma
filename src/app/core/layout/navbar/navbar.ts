@@ -31,8 +31,8 @@ export class Navbar {
   links = [
     { label: 'Home', route: '/' },
     { label: 'About', route: '/about' },
-    { label: 'Projects', route: '/projects' },
     { label: 'Equipment', route: '/equipment' },
+    { label: 'Projects', route: '/projects' },
     // { label: 'Insights', route: '/insights' },
     { label: 'Contact', route: '/contact' },
   ];
