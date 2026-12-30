@@ -29,12 +29,6 @@ export class About {
         'Magma is established as an indigenous heavy-lift and logistics firm, headquartered in the Trans Amadi industrial layout, Rivers State.',
     },
     {
-      year: '2018',
-      title: 'Marine spread online',
-      description:
-        'Tugboats, barges and landing craft join the fleet, extending operations across coastal and inland waterways with 24/7 support.',
-    },
-    {
       year: '2020',
       title: '100T lift capacity',
       description:
@@ -81,7 +75,7 @@ export class About {
       tag: '// Sector',
       title: 'Marine',
       description:
-        "Vessel maintenance, tug-and-barge spreads and defence logistics along Nigeria's coastline.",
+        "Vessel maintenance, marine logistics and defence support along Nigeria's coastline.",
     },
     {
       num: '05',

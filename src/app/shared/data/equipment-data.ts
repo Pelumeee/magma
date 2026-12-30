@@ -147,7 +147,4 @@ export const equipmentsList: { no: string; name: string; capacity: string }[] = 
   { no: '05', name: 'RT175 Rough Terrain Crane', capacity: '17.5T' },
   { no: '06', name: 'Tandem Crane & Spreader-Bar Rig', capacity: 'Dual-Lift' },
   { no: '07', name: 'Multi-Axle Lowbed Trailers', capacity: 'Abnormal Load' },
-  { no: '08', name: 'Tugboats & Barges', capacity: 'Various' },
-  { no: '09', name: 'Forklifts & Excavators', capacity: 'Fleet' },
-  { no: '10', name: 'Piling Equipment', capacity: 'Rig' },
 ];
